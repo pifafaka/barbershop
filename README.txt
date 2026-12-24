@@ -1,0 +1,1 @@
+GitHub Pages: upload CONTENTS of this folder to repository root. Settings > Pages > Deploy from a branch > main / (root) > Save. Public demo only; no Django, no actual bookings, no personal data. Map requires internet. Data copied from supplied project, not independently refreshed. Obtain owner permission before publishing branded materials.
